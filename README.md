@@ -26,12 +26,13 @@ uma solução. Estou em busca de **estágio ou primeira oportunidade em TI**.
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
 | [**Prime Motors**](https://github.com/galvaokkj/prime-motors) | Site e painel de concessionária: estoque, vendas, consignação e contratos em PDF | PHP, MySQL, JavaScript, FPDF |
-| **Clínica Acordada** | Sistema por assinatura para clínicas e salões: agenda on-line, atendimento no WhatsApp, lembretes e assistente com IA. Em produção | PHP, MySQL, Python |
-| **Next Food** | Plataforma SaaS multi-loja para restaurantes e delivery, com permissões por perfil e tempo real | Laravel, Vue.js, MySQL |
-| **Boteco do Pai** | Pedidos para restaurante: cardápio digital, painel em tempo real, app do motoboy e ponto eletrônico | PHP, MySQL, Tailwind |
+| [**Clínica Acordada**](https://github.com/galvaokkj/clinica-acordada) | SaaS por assinatura para clínicas e salões: agenda on-line, atendimento no WhatsApp e assistente com IA. Em produção | PHP, MySQL, Python |
+| [**Next Food**](https://github.com/galvaokkj/next-food) | Plataforma SaaS multi-loja para restaurantes e delivery, modular e em tempo real | Laravel, Vue.js, MySQL |
+| [**Move Saúde**](https://github.com/galvaokkj/move-saude) | Transporte de pacientes (TFD) para Secretarias Municipais de Saúde: escalas, vagas e fila de espera | PHP, MySQL |
 | **Chutô** | Jogos interativos para lives do TikTok, com overlay para OBS e extensão do Chrome | TypeScript, Node.js |
 
-Os projetos sem link são produtos comerciais com código privado. Posso mostrar o funcionamento em uma conversa.
+**Clínica Acordada** e **Next Food** são produtos comerciais: os repositórios são vitrines — mostram as telas e a
+arquitetura, com o código-fonte fechado. Os projetos sem link têm código privado; posso mostrar em uma conversa.
 
 ### 📫 Contato
 
